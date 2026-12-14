@@ -1,0 +1,48 @@
+<ivy-module version="2.0">
+  <info organisation="bundledModule" module="intellij.platform.ide.bootstrap" revision="PY-263.8311.194"/>
+  <configurations>
+    <conf name="default" visibility="public"/>
+  </configurations>
+  <publications>
+    <artifact name="intellij.platform.ide.bootstrap" ext="jar" conf="default" url="lib"/>
+  </publications>
+  <dependencies>
+    <dependency org="bundledModule" name="fleet.kernel" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="fleet.rhizomedb" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.libraries.hash4j" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.libraries.jbr" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.libraries.netty.codec.http" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.analysis" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.concurrency" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.core" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.core.impl" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.core.ui" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.diagnostic.telemetry" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.diagnostic.telemetry.impl" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.editor.ui" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.eel.impl" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.eel.nioFs.impl" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.eel.provider" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.icons.impl" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.icons.impl.intellij" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.ide.bootstrap.eel" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.ide.bootstrap.kernel" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.ide.core" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.ide.core.impl" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.ide.impl" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.ide.initialConfigImport" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.ide.progress" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.ide.ui" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.indexing" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.lvcs" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.projectModel" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.projectModel.impl" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.serviceContainer" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.settings" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.statistics" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.util.coroutines" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.util.ex" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.util.ui" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.welcomeScreen" rev="PY-263.8311.194"/>
+  </dependencies>
+</ivy-module>

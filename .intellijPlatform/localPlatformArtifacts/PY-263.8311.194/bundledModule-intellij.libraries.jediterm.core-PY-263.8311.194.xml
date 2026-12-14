@@ -1,0 +1,10 @@
+<ivy-module version="2.0">
+  <info organisation="bundledModule" module="intellij.libraries.jediterm.core" revision="PY-263.8311.194"/>
+  <configurations>
+    <conf name="default" visibility="public"/>
+  </configurations>
+  <publications>
+    <artifact name="intellij.libraries.jediterm.core" ext="jar" conf="default" url="lib"/>
+  </publications>
+  <dependencies/>
+</ivy-module>

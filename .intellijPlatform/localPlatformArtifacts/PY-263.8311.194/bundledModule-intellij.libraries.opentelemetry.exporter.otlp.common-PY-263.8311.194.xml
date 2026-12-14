@@ -1,0 +1,14 @@
+<ivy-module version="2.0">
+  <info organisation="bundledModule" module="intellij.libraries.opentelemetry.exporter.otlp.common" revision="PY-263.8311.194"/>
+  <configurations>
+    <conf name="default" visibility="public"/>
+  </configurations>
+  <publications>
+    <artifact name="intellij.libraries.opentelemetry.exporter.otlp.common" ext="jar" conf="default" url="lib"/>
+  </publications>
+  <dependencies>
+    <dependency org="bundledModule" name="intellij.libraries.opentelemetry" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.libraries.opentelemetry.sdk.autoconfigure.spi" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.libraries.opentelemetry.exporter.sender.jdk" rev="PY-263.8311.194"/>
+  </dependencies>
+</ivy-module>

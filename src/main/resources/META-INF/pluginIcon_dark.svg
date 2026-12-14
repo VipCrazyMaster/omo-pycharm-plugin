@@ -1,0 +1,8 @@
+<svg width="40" height="40" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <!-- Little cat head: two ears, big round eyes, triangle nose, whiskers. -->
+    <path d="M3.05 2.2L3.7 5.0C2.8 6.0 2.2 7.4 2.2 8.9C2.2 12.0 4.8 14.0 8 14.0C11.2 14.0 13.8 12.0 13.8 8.9C13.8 7.4 13.2 6.0 12.3 5.0L12.95 2.2L10.2 3.7C9.5 3.5 8.8 3.4 8 3.4C7.2 3.4 6.5 3.5 5.8 3.7L3.05 2.2Z" fill="#E36F3D"/>
+    <circle cx="6.05" cy="8.15" r="1.0" fill="#1E1E1E"/>
+    <circle cx="9.95" cy="8.15" r="1.0" fill="#1E1E1E"/>
+    <path d="M8 9.75L8.62 10.45H7.38L8 9.75Z" fill="#1E1E1E"/>
+    <path d="M0.7 8.6H3.0M0.55 10.0H3.0M13.0 8.6H15.3M13.0 10.0H15.45" stroke="#E36F3D" stroke-width="0.7" stroke-linecap="round"/>
+</svg>

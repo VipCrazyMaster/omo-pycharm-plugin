@@ -1,0 +1,15 @@
+<ivy-module version="2.0">
+  <info organisation="bundledModule" module="intellij.libraries.ktor.client" revision="PY-263.8311.194"/>
+  <configurations>
+    <conf name="default" visibility="public"/>
+  </configurations>
+  <publications>
+    <artifact name="intellij.libraries.ktor.client" ext="jar" conf="default" url="lib"/>
+  </publications>
+  <dependencies>
+    <dependency org="bundledModule" name="intellij.libraries.kotlinx.coroutines.slf4j" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.libraries.kotlinx.serialization.json.io" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.libraries.ktor.io" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.libraries.ktor.utils" rev="PY-263.8311.194"/>
+  </dependencies>
+</ivy-module>

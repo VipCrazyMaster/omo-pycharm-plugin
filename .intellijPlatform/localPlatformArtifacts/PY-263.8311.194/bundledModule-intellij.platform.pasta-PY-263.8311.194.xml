@@ -1,0 +1,20 @@
+<ivy-module version="2.0">
+  <info organisation="bundledModule" module="intellij.platform.pasta" revision="PY-263.8311.194"/>
+  <configurations>
+    <conf name="default" visibility="public"/>
+  </configurations>
+  <publications>
+    <artifact name="intellij.platform.pasta" ext="jar" conf="default" url="lib"/>
+  </publications>
+  <dependencies>
+    <dependency org="bundledModule" name="fleet.andel" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="fleet.kernel" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="fleet.rhizomedb" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.libraries.fastutil" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.libraries.kotlinx.collections.immutable" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.libraries.kotlinx.coroutines.core" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.libraries.kotlinx.serialization.core" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.core" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.util.coroutines" rev="PY-263.8311.194"/>
+  </dependencies>
+</ivy-module>

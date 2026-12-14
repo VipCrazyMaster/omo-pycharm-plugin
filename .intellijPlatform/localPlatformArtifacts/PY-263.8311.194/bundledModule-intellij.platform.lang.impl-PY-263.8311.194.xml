@@ -1,0 +1,109 @@
+<ivy-module version="2.0">
+  <info organisation="bundledModule" module="intellij.platform.lang.impl" revision="PY-263.8311.194"/>
+  <configurations>
+    <conf name="default" visibility="public"/>
+  </configurations>
+  <publications>
+    <artifact name="intellij.platform.lang.impl" ext="jar" conf="default" url="lib"/>
+  </publications>
+  <dependencies>
+    <dependency org="bundledModule" name="fleet.rhizomedb" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.libraries.caffeine" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.libraries.cli.parser" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.libraries.commons.lang3" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.libraries.commons.logging" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.libraries.fastutil" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.libraries.gson" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.libraries.guava" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.libraries.hash4j" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.libraries.jackson3" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.libraries.jackson3.databind" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.libraries.jackson3.module.kotlin" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.libraries.jsoup" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.libraries.kotlinx.collections.immutable" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.libraries.kotlinx.coroutines.core" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.libraries.kotlinx.html" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.libraries.kotlinx.serialization.core" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.libraries.kotlinx.serialization.json" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.libraries.kotlinx.serialization.protobuf" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.libraries.lz4" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.libraries.miglayout.swing" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.libraries.opentelemetry" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.libraries.opentelemetry.semconv" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.libraries.oro.matcher" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.libraries.rd.core" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.libraries.rd.swing" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.libraries.velocity" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.libraries.xz" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.analysis" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.analysis.impl" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.backend.observation" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.backend.workspace" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.builtInServer" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.codeStyle" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.codeStyle.impl" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.concurrency" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.configurationStore.impl" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.consoleView" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.consoleView.impl" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.core" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.core.impl" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.core.ui" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.diagnostic.telemetry" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.diagnostic.telemetry.impl" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.diff" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.diff.impl" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.editor.ex" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.editor.ui" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.eel.provider" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.experiment" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.foldings" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.ide.codeinsight.inline" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.ide.concurrency" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.ide.core" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.ide.core.impl" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.ide.core.plugins" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.ide.impl" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.ide.observable" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.ide.progress" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.ide.rpc" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.ide.ui" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.ide.util.io.impl" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.indexing" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.indexing.impl" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.kernel" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.lang" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.lang.core" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.locking.impl" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.lvcs" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.macro" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.project" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.projectFrame" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.projectModel" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.projectModel.impl" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.rd.community" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.refactoring" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.rpc.lite" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.runtime.product" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.serviceContainer" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.statistics" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.syntax" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.syntax.psi" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.syntax.util" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.testIntegration" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.testIntegration.ui" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.usageView" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.usageView.impl" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.util.coroutines" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.util.diff" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.util.ex" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.util.io.storages" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.util.progress" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.util.text.matching" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.util.ui" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.welcomeScreen" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.welcomeScreen.impl" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.workspace.jps" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.workspace.storage" rev="PY-263.8311.194"/>
+  </dependencies>
+</ivy-module>

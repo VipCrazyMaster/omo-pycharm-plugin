@@ -1,0 +1,15 @@
+<ivy-module version="2.0">
+  <info organisation="bundledModule" module="intellij.platform.core.ui" revision="PY-263.8311.194"/>
+  <configurations>
+    <conf name="default" visibility="public"/>
+  </configurations>
+  <publications>
+    <artifact name="intellij.platform.core.ui" ext="jar" conf="default" url="lib"/>
+  </publications>
+  <dependencies>
+    <dependency org="bundledModule" name="intellij.libraries.hash4j" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.core" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.icons.api" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.util.ui" rev="PY-263.8311.194"/>
+  </dependencies>
+</ivy-module>

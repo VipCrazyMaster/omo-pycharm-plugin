@@ -1,0 +1,12 @@
+<ivy-module version="2.0">
+  <info organisation="bundledModule" module="intellij.libraries.pty4j" revision="PY-263.8311.194"/>
+  <configurations>
+    <conf name="default" visibility="public"/>
+  </configurations>
+  <publications>
+    <artifact name="intellij.libraries.pty4j" ext="jar" conf="default" url="plugins/pty4j-plugin/lib/modules"/>
+  </publications>
+  <dependencies>
+    <dependency org="bundledModule" name="intellij.libraries.jna" rev="PY-263.8311.194"/>
+  </dependencies>
+</ivy-module>

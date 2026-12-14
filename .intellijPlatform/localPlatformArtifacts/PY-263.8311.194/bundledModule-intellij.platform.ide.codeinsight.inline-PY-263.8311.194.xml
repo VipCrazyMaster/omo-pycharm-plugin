@@ -1,0 +1,31 @@
+<ivy-module version="2.0">
+  <info organisation="bundledModule" module="intellij.platform.ide.codeinsight.inline" revision="PY-263.8311.194"/>
+  <configurations>
+    <conf name="default" visibility="public"/>
+  </configurations>
+  <publications>
+    <artifact name="intellij.platform.ide.codeinsight.inline" ext="jar" conf="default" url="lib"/>
+  </publications>
+  <dependencies>
+    <dependency org="bundledModule" name="fleet.util.core" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.libraries.kotlinx.serialization.core" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.analysis" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.analysis.impl" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.codeStyle" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.concurrency" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.core" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.core.impl" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.core.ui" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.editor.ex" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.editor.ui" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.ide.core" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.ide.impl" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.ide.ui" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.lang" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.projectModel" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.projectModel.impl" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.statistics" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.util.coroutines" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.util.ui" rev="PY-263.8311.194"/>
+  </dependencies>
+</ivy-module>

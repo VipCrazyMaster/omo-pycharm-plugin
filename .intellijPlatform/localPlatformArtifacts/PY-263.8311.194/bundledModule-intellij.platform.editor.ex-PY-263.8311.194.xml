@@ -1,0 +1,25 @@
+<ivy-module version="2.0">
+  <info organisation="bundledModule" module="intellij.platform.editor.ex" revision="PY-263.8311.194"/>
+  <configurations>
+    <conf name="default" visibility="public"/>
+  </configurations>
+  <publications>
+    <artifact name="intellij.platform.editor.ex" ext="jar" conf="default" url="lib"/>
+  </publications>
+  <dependencies>
+    <dependency org="bundledModule" name="intellij.libraries.fastutil" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.libraries.jbr" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.libraries.kotlinx.collections.immutable" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.core" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.core.impl" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.core.ui" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.editor.ui" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.indexing" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.indexing.impl" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.projectModel" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.projectModel.impl" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.statistics" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.util.ex" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.util.ui" rev="PY-263.8311.194"/>
+  </dependencies>
+</ivy-module>

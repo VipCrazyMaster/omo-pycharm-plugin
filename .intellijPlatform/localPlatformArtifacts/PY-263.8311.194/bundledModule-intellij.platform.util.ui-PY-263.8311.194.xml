@@ -1,0 +1,25 @@
+<ivy-module version="2.0">
+  <info organisation="bundledModule" module="intellij.platform.util.ui" revision="PY-263.8311.194"/>
+  <configurations>
+    <conf name="default" visibility="public"/>
+  </configurations>
+  <publications>
+    <artifact name="intellij.platform.util.ui" ext="jar" conf="default" url="lib"/>
+  </publications>
+  <dependencies>
+    <dependency org="bundledModule" name="intellij.libraries.aalto.xml" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.libraries.caffeine" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.libraries.fastutil" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.libraries.hash4j" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.libraries.imgscalr" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.libraries.java.compatibility" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.libraries.jbr" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.libraries.jsvg" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.libraries.kotlinx.coroutines.core" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.libraries.kotlinx.serialization.core" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.libraries.kotlinx.serialization.protobuf" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.libraries.mvstore" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.libraries.netty.buffer" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.util.ex" rev="PY-263.8311.194"/>
+  </dependencies>
+</ivy-module>

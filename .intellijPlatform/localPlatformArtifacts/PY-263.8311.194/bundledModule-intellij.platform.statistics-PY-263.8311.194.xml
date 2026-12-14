@@ -1,0 +1,36 @@
+<ivy-module version="2.0">
+  <info organisation="bundledModule" module="intellij.platform.statistics" revision="PY-263.8311.194"/>
+  <configurations>
+    <conf name="default" visibility="public"/>
+  </configurations>
+  <publications>
+    <artifact name="intellij.platform.statistics" ext="jar" conf="default" url="lib"/>
+  </publications>
+  <dependencies>
+    <dependency org="bundledModule" name="intellij.libraries.caffeine" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.libraries.fastutil" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.libraries.fus.ap.validation" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.libraries.jackson3" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.libraries.jackson3.databind" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.libraries.jackson3.module.kotlin" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.libraries.jetbrains.annotations" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.libraries.kotlin.reflect" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.libraries.kotlinx.collections.immutable" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.libraries.kotlinx.coroutines.core" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.libraries.kotlinx.serialization.core" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.libraries.kotlinx.serialization.json" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.concurrency" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.core" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.core.impl" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.core.ui" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.editor.ui" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.ide.core" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.ide.core.plugins" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.productMode" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.projectFrame" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.projectModel" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.runtime.product" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.statistics.uploader" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.platform.util.ex" rev="PY-263.8311.194"/>
+  </dependencies>
+</ivy-module>

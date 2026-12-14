@@ -1,0 +1,13 @@
+<ivy-module version="2.0">
+  <info organisation="bundledModule" module="intellij.platform.ide.util.io.impl" revision="PY-263.8311.194"/>
+  <configurations>
+    <conf name="default" visibility="public"/>
+  </configurations>
+  <publications>
+    <artifact name="intellij.platform.ide.util.io.impl" ext="jar" conf="default" url="lib"/>
+  </publications>
+  <dependencies>
+    <dependency org="bundledModule" name="intellij.libraries.jackson3" rev="PY-263.8311.194"/>
+    <dependency org="bundledModule" name="intellij.libraries.jetbrains.annotations" rev="PY-263.8311.194"/>
+  </dependencies>
+</ivy-module>

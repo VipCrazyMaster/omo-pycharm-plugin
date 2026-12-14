@@ -1,0 +1,42 @@
+<idea-plugin>
+    <id>dev.omo.pycharm</id>
+    <name>OMO Standalone</name>
+    <vendor url="https://github.com/code-yeongyu/oh-my-openagent">OMO</vendor>
+
+    <description><![CDATA[
+        <b>OMO Standalone</b> launches the OMO standalone TUI inside a PyCharm terminal
+        editor tab at the project root. Click the OMO icon in the right tool window
+        stripe, or use <i>Tools | Launch OMO Standalone</i>.
+    ]]></description>
+
+    <depends>com.intellij.modules.platform</depends>
+    <depends>org.jetbrains.plugins.terminal</depends>
+
+    <actions>
+        <action id="Omo.Launch"
+                class="dev.omo.pycharm.LaunchOmoAction"
+                text="Launch OMO Standalone"
+                description="Open or focus the OMO terminal tab"
+                icon="/icons/omo.svg">
+            <add-to-group group-id="ToolsMenu" anchor="first"/>
+        </action>
+    </actions>
+
+    <extensions defaultExtensionNs="com.intellij">
+        <toolWindow id="OMO"
+                    anchor="right"
+                    icon="/icons/omo.svg"
+                    factoryClass="dev.omo.pycharm.OmoToolWindowFactory"/>
+
+        <projectService serviceImplementation="dev.omo.pycharm.OmoTerminalService"/>
+
+        <fileEditorProvider implementation="dev.omo.pycharm.terminal.OmoTerminalFileEditorProvider"/>
+
+        <applicationConfigurable id="dev.omo.pycharm.settings"
+                                 displayName="OMO Standalone"
+                                 instance="dev.omo.pycharm.settings.OmoSettingsConfigurable"
+                                 parentId="tools"/>
+
+        <notificationGroup id="OMO Standalone" displayType="BALLOON"/>
+    </extensions>
+</idea-plugin>
