@@ -138,7 +138,7 @@ class OmoLauncherResolver(
     ): OmoLaunchSpec {
         // Resume the newest session in the project, the way the OpenCode plugin reopens its last one;
         // --continue starts a fresh session when the project has none.
-        val args = listOf("--omo-side-panel", "--tui-mode", "fullscreen", "--continue")
+        val args = listOf("--omo-side-panel", "--tui-mode", "fullscreen", "--continue", "--no-recommended-models")
         val environment = LinkedHashMap<String, String>()
 
         val command = if (installation.needsNode) {
